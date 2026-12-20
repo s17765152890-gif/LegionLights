@@ -25,6 +25,7 @@ xcrun swiftc -O Lights.swift Themes.swift Panel.swift -o "$app/Contents/MacOS/Le
 xcrun swiftc -parse-as-library Icon.swift -o "$build/draw-icon"
 "$build/draw-icon" "$build/Icon.iconset"
 iconutil -c icns "$build/Icon.iconset" -o "$app/Contents/Resources/Legion.icns"
+install -m 0644 LICENSE "$app/Contents/Resources/LICENSE"
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

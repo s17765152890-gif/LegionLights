@@ -1,5 +1,7 @@
 # LegionLights · 刃机箱灯光
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 在 macOS 上调节联想拯救者刃系列台式机的机箱灯光。应用用 SwiftUI 编写，通过 IOKit 直接访问 USB HID 灯控器，运行时无需 Windows、Legion Zone 或额外的内核扩展。
 
 Native macOS lighting control for Lenovo Legion desktops with the **17EF:C955** USB controller. Tested on a Legion 7000K desktop running macOS 26.7.3. The interface is in Simplified Chinese.
@@ -73,4 +75,6 @@ xcrun swiftc Lights.swift Themes.swift Test.swift -o "$out/check"
 
 本项目为非官方独立实现。分区映射与主题参数参照本机 Legion Zone 的 90XF 配置，并对照 [OpenRGB 的 C955 支持记录](https://gitlab.com/CalcProgrammer1/OpenRGB/-/merge_requests/3760)。机型介绍见[联想社区](https://club.lenovo.com.cn/thread-7926118-1-1.html)。仓库不含联想软件、固件或字体文件。
 
-代码采用 [MIT 许可证](LICENSE)。Lenovo 和 LEGION 商标归各自权利人所有。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，属于源码可见许可。第 2 条排除了 Anthropic 及条款列明的其他主体。其他用户可按协议使用、修改、分发和商用。再分发或发布衍生作品时，须保留版权声明、许可声明和第 2 条的限制。构建脚本会将完整协议放入应用包的 `Contents/Resources/LICENSE`。
+
+许可证标识为 `LicenseRef-MITNC-1.0`。详见 [MITNC 项目说明](https://github.com/the-shop/mitnc)。Lenovo 和 LEGION 商标归各自权利人所有。
